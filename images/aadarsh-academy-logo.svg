@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<title>AADARSH ACADEMY</title>
+<defs>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5263a"/><stop offset="1" stop-color="#142e63"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0444d"/><stop offset="1" stop-color="#a9152d"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315b98"/><stop offset="1" stop-color="#0b1c43"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="1200" fill="#fff"/>
+<circle cx="600" cy="600" r="510" fill="#fff" stroke="url(#ring)" stroke-width="17"/>
+<circle cx="600" cy="600" r="489" fill="none" stroke="#e7e9ee" stroke-width="3"/>
+<g filter="url(#shadow)" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M350 465 465 190Q490 132 548 132T625 190L744 465Q756 493 730 507T688 492L572 220Q562 196 543 196T514 220L398 492Q384 521 356 507T350 465Z" fill="url(#blue)"/>
+ <path d="M470 465 585 190Q610 132 668 132T745 190L864 465Q876 493 850 507T808 492L692 220Q682 196 663 196T634 220L518 492Q504 521 476 507T470 465Z" fill="url(#red)"/>
+ <path d="M330 430C405 370 493 354 602 334S791 286 846 235C873 210 903 229 891 260 862 334 760 374 638 397S422 443 365 491C339 513 310 487 330 459" fill="none" stroke="url(#red)" stroke-width="48"/>
+</g>
+<text x="600" y="650" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="77" font-weight="800" letter-spacing="2"><tspan fill="#c5263a">AADARSH</tspan><tspan dx="17" fill="#142e63">ACADEMY</tspan></text>
+<g transform="translate(960 574)" fill="#142e63"><path d="M0 16 43 0 86 16 43 32Z"/><path d="M15 25V43Q43 61 71 43V25L43 36Z"/><path d="M83 18V46" stroke="#142e63" stroke-width="4"/><circle cx="83" cy="49" r="5"/></g>
+<path d="M235 710H365M835 710H965" stroke="#c5263a" stroke-width="5"/>
+<text x="600" y="724" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="600" fill="#24395f">A Quality Computer Education</text>
+<rect x="280" y="775" width="640" height="112" rx="56" fill="url(#blue)"/>
+<text x="600" y="850" text-anchor="middle" font-family="Noto Sans Devanagari,Mangal,sans-serif" font-size="62" font-weight="700" fill="#fff">आदर्श एकेडमी</text>
+<path d="M370 940H485M715 940H830" stroke="#c5263a" stroke-width="5"/>
+<text x="600" y="958" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="700" letter-spacing="7" fill="#c5263a">Since 2010</text>
+</svg>
